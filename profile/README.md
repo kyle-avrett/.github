@@ -1,6 +1,6 @@
 # Hi, I'm Kyle
 
-I’m a Hands-On CTO
+I’m a Hands-on CTO
 
 I’ve spent 13 years building software and 7 years leading engineering teams across SaaS, cloud infrastructure, healthcare, and software-enabled operations
 
